@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Thought Jar - Fortune Cookies for Your Brain</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>🫙 Thought Jar</h1>
+            <p class="subtitle">Fortune cookies for your brain</p>
+        </header>
+
+        <main>
+            <div class="jar-container">
+                <div class="jar">
+                    <div class="jar-lid"></div>
+                    <div class="jar-body">
+                        <div class="thoughts-count" id="thoughtsCount">0 thoughts in jar</div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="controls">
+                <div class="add-thought-section">
+                    <textarea 
+                        id="thoughtInput" 
+                        placeholder="Write a random thought, question, or idea..."
+                        maxlength="280"
+                    ></textarea>
+                    <button id="addThought" class="btn primary">Add to Jar</button>
+                </div>
+
+                <div class="daily-thought-section">
+                    <button id="drawThought" class="btn secondary">Draw a Random Thought</button>
+                    <div id="drawnThought" class="thought-display"></div>
+                    <div id="lastDrawn" class="last-drawn"></div>
+                </div>
+            </div>
+
+            <div class="stats">
+                <div class="stat">
+                    <span class="stat-number" id="totalThoughts">0</span>
+                    <span class="stat-label">Total Thoughts</span>
+                </div>
+                <div class="stat">
+                    <span class="stat-number" id="daysUsed">0</span>
+                    <span class="stat-label">Times Drawn</span>
+                </div>
+            </div>
+
+            <div class="all-thoughts-section">
+                <button id="toggleAllThoughts" class="btn tertiary">View All Thoughts</button>
+                <div id="allThoughts" class="all-thoughts hidden"></div>
+            </div>
+        </main>
+
+        <footer>
+            <p>A daily dose of your own wisdom and curiosity ✨</p>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
